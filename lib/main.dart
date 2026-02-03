@@ -1,5 +1,5 @@
-import 'package:ai_demo/screens/chat.dart';
 import 'package:flutter/material.dart';
+import 'package:med_ai_assisstant/screens/chat.dart';
 
 void main() {
   runApp(const MyApp());
