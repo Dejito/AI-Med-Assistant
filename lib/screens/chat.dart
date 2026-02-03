@@ -10,7 +10,7 @@ class MedicalChatScreen extends StatefulWidget {
 }
 
 class _MedicalChatScreenState extends State<MedicalChatScreen> {
-  String apiKey = "AIzaSyA61z-pmIKs_53MJwbJ43uAzsdQZSTorQU";
+  String apiKey = "";
 
   @override
   void initState() {
@@ -45,7 +45,7 @@ class _MedicalChatScreenState extends State<MedicalChatScreen> {
           ),
           provider: GeminiProvider(
             model: GenerativeModel(
-              model: "gemini-2.0-flash",
+              model: "gemini-1.5-flash",
               apiKey: apiKey,
               systemInstruction: Content.system(
                 "You are a professional medical health assistant. Only respond to health and medically related questions and make them concise and straight to the point without too much explanation."
