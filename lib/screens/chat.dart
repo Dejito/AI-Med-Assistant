@@ -34,8 +34,7 @@ class _MedicalChatScreenState extends State<MedicalChatScreen> {
             "How do I know if I need to see a doctor?",
             "What should I eat to boost my immunity?"
           ],
-          style: LlmChatViewStyle(
-            backgroundColor: Colors.white,
+          style: LlmChatViewStyle(backgroundColor: Colors.white,
             chatInputStyle: ChatInputStyle(
               hintText: "Enter your message",
               decoration: const BoxDecoration().copyWith(
